@@ -1,8 +1,8 @@
 project_peril wiki!
 
 Idéer:
-- Rust til implementering
-- Vulkan til rendering
-- Racingspill med kontrollerstøte
+- Rust!
+- Vulkan!
+- Racingspill med kontrollerstøtte (https://crates.io/crates/gilrs)
 - Procedural generation av bane basert på NURBS
-- Tøff fysikkmotor med ordentlig modellering av krefter
+- Fysikkmotor med modellering av krefter
